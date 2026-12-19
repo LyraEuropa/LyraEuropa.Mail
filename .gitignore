@@ -1,0 +1,14 @@
+bin/
+obj/
+artifacts/
+.vs/
+.idea/
+*.user
+*.suo
+TestResults/
+coverage/
+*.nupkg
+*.snupkg
+
+# Local planning files, kept out of the public repository
+docs/plans/
